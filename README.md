@@ -10,6 +10,7 @@
 [![Website](https://img.shields.io/badge/Company-Website-126FAD?style=for-the-badge)](https://yamaahmadi.fr)
 [![Yama AI](https://img.shields.io/badge/Yama-AI-18A5AA?style=for-the-badge)](https://ai.yamaahmadi.com)
 [![Yama Security](https://img.shields.io/badge/Yama-Security-126FAD?style=for-the-badge)](https://security.yamaahmadi.com)
+[![Yamini Voice](https://img.shields.io/badge/Yamini-Voice-087F6D?style=for-the-badge)](https://voice.chatyamini.com/)
 [![Email](https://img.shields.io/badge/Contact-Email-18A5AA?style=for-the-badge)](mailto:support@yamaahmadi.fr)
 
 </div>
@@ -23,6 +24,12 @@ I'm **Yama Ahmadi**, an IT infrastructure and support professional and the found
 I work across end-user computing, networks, systems, cloud productivity, IT operations, and cybersecurity. Alongside providing practical IT services for organizations, I am developing software and AI-powered products for individuals and businesses.
 
 **My focus:** reliable infrastructure, secure systems, useful automation, and technology that serves real-world needs.
+
+## Featured product: Yamini Voice
+
+**Yamini Voice** is a browser-based text-to-speech studio for turning written text into audio. It supports multiple languages, including Dari and Pashto, for voiceovers, lessons, and other content.
+
+**[Try Yamini Voice →](https://voice.chatyamini.com/)**
 
 ## What I work on
 
