@@ -29,7 +29,7 @@ I work across end-user computing, networks, systems, cloud productivity, IT oper
 
 **Yamini Voice** is a browser-based text-to-speech studio for turning written text into audio. It supports multiple languages, including Dari and Pashto, for voiceovers, lessons, and other content.
 
-**[Try Yamini Voice →](https://voice.chatyamini.com/)**
+**[Try Yamini Voice →](https://voice.chatyamini.com/)** · [Open-source browser demo](https://github.com/yaahmadi/yamini-voice-demo)
 
 ## What I work on
 
