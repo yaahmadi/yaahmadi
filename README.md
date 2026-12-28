@@ -12,7 +12,7 @@ Turn text into speech in your browser. The [hosted Yamini Voice studio](https://
 
 ## Products
 
-- **[ChatYamini](https://chatyamini.com/chat)** — A multilingual AI assistant for writing, coding, and everyday work. A product by Yama AI LTD. [Public prototype on GitHub](https://github.com/yaahmadi/ChatYamini).
+- **[ChatYamini](https://chatyamini.com/chat)** — A multilingual AI assistant for writing, coding, and everyday work. A product by Yama AI LTD. [Historical development prototype](https://github.com/yaahmadi/ChatYamini) (separate from the current hosted service).
 - **[Ychat](https://github.com/yaahmadi/ychat)** — A real-time messaging progressive web app.
 - **[Yama Security](https://security.yamaahmadi.com/)** — Endpoint security software for Windows and macOS.
 
